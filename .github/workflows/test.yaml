@@ -5,6 +5,9 @@ on:
     branches:
       - main
 
+env:
+  JETON_API: "ooo"
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -30,8 +33,6 @@ jobs:
           uv run --with pylint pylint src --fail-under=5
 
       - name: Test that code runs smoothly
-        env:
-          JETON_API: ${{ secrets.JETON_API }}
         run: uv run main.py
 
       - name: Upload recording.log artifact
