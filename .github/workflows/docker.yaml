@@ -1,5 +1,5 @@
 name: ci
-# docker
+
 on:
   push:
     branches:
@@ -27,4 +27,4 @@ jobs:
         uses: docker/build-push-action@v7
         with:
           push: true
-          tags: marione25/app:latest
+          tags: marione25/application:latest
