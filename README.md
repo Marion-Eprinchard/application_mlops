@@ -1,3 +1,5 @@
+[![ci](https://github.com/Marion-Eprinchard/application_mlops/actions/workflows/docker.yaml/badge.svg)](https://github.com/Marion-Eprinchard/application_mlops/actions/workflows/docker.yaml)
+
 # Prix de l'immobilier en petite couronne parisienne
 
 Prédiction du prix au m² des logements vendus en 2022 à Paris et dans
